@@ -1,0 +1,13 @@
+.categories-page {
+  padding: 32px 24px;
+  text-align: left;
+}
+
+.categories-page h1 {
+  font-size: 32px;
+  margin: 0 0 16px;
+}
+
+.categories-placeholder {
+  color: var(--text);
+}

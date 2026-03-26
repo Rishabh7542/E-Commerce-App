@@ -1,0 +1,36 @@
+# === Java / Spring Boot (Backend) ===
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+hs_err_pid*
+
+# Maven wrapper (optional — remove these lines if you want to commit the wrapper)
+.mvn/wrapper/maven-wrapper.jar
+
+# === Node / React (Frontend) ===
+node_modules/
+dist/
+*.local
+
+# === IDE ===
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# === OS ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === Environment / Secrets ===
+.env
+.env.*
